@@ -226,7 +226,7 @@ The repository structure can be updated as additional notebooks, model files and
 🚀 How to Run This Project
 Step 1: Clone the repository
 bash
-git clone https://github.com/Buks-lab/DEVELOPING-CLASSIFIERS-TO-IDENTIFY-CUSTOMER-CHURN-IN-BROADBAND-SERVICE-DELIVERY-
+git clone https://github.com/Buks-lab/Developing-Clasifiers-to-Identify-Customer-Churn
 
 
 Step 2: Navigate to the project directory
