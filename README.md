@@ -222,28 +222,35 @@ DEVELOPING-CLASSIFIERS-TO-IDENTIFY-CUSTOMER-CHURN/
 
 The repository structure can be updated as additional notebooks, model files and evaluation reports are developed.
 
+
 🚀 How to Run This Project
 Step 1: Clone the repository
 bash
-git clone https://github.com/Vinushya169/DEVELOPING-CLASSIFIERS-TO-IDENTIFY-CUSTOMER-CHURN.git
+git clone https://github.com/Buks-lab/DEVELOPING-CLASSIFIERS-TO-IDENTIFY-CUSTOMER-CHURN-IN-BROADBAND-SERVICE-DELIVERY-
+
 
 Step 2: Navigate to the project directory
 bash
 cd DEVELOPING-CLASSIFIERS-TO-IDENTIFY-CUSTOMER-CHURN
 
+
 Step 3: Install the required libraries
 bash
 pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+
 
 Step 4: Launch Jupyter Notebook
 bash
 jupyter notebook
 
+
 Step 5: Open the project notebook
 
 Open churn-analysis.ipynb and execute the notebook cells sequentially to explore the dataset, visualisations, customer risk segmentation and machine learning analysis.
 
+
 🔮 Future Improvements
+
 
 Potential extensions to this project include:
 
@@ -256,6 +263,8 @@ Developing an interactive customer churn prediction dashboard using Power BI or 
 Incorporating customer satisfaction and network performance indicators.
 Developing a customer retention recommendation system.
 Monitoring model performance over time to identify changes in customer behaviour.
+
+
 📝 Conclusion
 
 The Developing Classifiers to Identify Customer Churn in Broadband Service Delivery project explores how machine learning and data analytics can be applied to understand and predict customer churn within the broadband telecommunications industry.
@@ -270,14 +279,19 @@ The overarching goal is to move from reactive churn management towards proactive
 
 
 
+
+
 Author
 Bukunmi
 
 Data Scientist | Python | Data Analytics | Data Visualization | Machine Learning | Supervised Learning
 
 GitHub: https://github.com/Buks-lab
+
 Project Repository: https://github.com/Buks-lab?tab=repositories
+
 LinkedIn: https://www.linkedin.com/in/oluwabukunmi-omotosho-586662167
+
 Follow for more Data Science and Machine Learning project 
 
 Thanks for visiting my project!
